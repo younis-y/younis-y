@@ -57,6 +57,6 @@ Lévy models, and price formation and transmission in energy and commodity marke
 Reach me at younis.y@outlook.com.
 
 *Also on this account as side projects rather than research:
-[RealTech-Hackathon](https://github.com/younis-y/RealTech-Hackathon) (hackathon build, with
+[veo-area-recommender](https://github.com/younis-y/veo-area-recommender) (hackathon build, with
 [@MasteraSnackin](https://github.com/MasteraSnackin), who wrote most of it),
 [ki-legends](https://github.com/younis-y/ki-legends) (single-file browser fighting game).*
